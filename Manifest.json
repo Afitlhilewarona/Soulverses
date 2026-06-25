@@ -1,0 +1,22 @@
+{
+  "name": "Soul Verses",
+  "short_name": "Soul Verses",
+  "description": "A poetry sanctuary by Gwenlyn",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#1a1220",
+  "theme_color": "#c9963a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/1a1220/c9963a?text=SV",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/1a1220/c9963a?text=SV",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
